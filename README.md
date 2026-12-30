@@ -50,7 +50,7 @@ word-hunt   Created 2026-12-04   Python (aiohttp), WebSockets, SQLite, React
 
 ```text
 REPO                                                   MERGED   FOCUS
-kubescape/kubescape                                    19       Terraform, Helm, SARIF, report fixes
+kubescape/kubescape                                    22      Terraform, Helm, SARIF, report fixes
 OWASP/CheatSheetSeries                                 7        Code fences, RSS feed, redirects
 khandelwalkrishna707-arch/Financial-Audit-Log-Search   1        Escaped LIKE transaction ID search
 ```
