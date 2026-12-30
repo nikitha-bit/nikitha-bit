@@ -101,7 +101,7 @@ applied_ai = "learning"
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" height="28" alt="React" title="React" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" height="28" alt="SQLite" title="SQLite" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-plain.svg" height="28" alt="Kubernetes" title="Kubernetes" />&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/helm/helm-original.svg" height="28" alt="Helm" title="Helm" />&nbsp;
+<img src="https://cdn.simpleicons.org/helm/7aa2ff" height="28" alt="Helm" title="Helm" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/terraform/terraform-original.svg" height="28" alt="Terraform" title="Terraform" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="28" alt="Git" title="Git" />&nbsp;
 
@@ -120,9 +120,30 @@ applied_ai = "learning"
 
 ---
 
+### `nikitha@github:~$ languages --by files-touched`
+
+```text
+Go          ██████████████████░░░░░░░   73.4%   80 files
+Python      ██░░░░░░░░░░░░░░░░░░░░░░░    7.3%    8 files
+JavaScript  █░░░░░░░░░░░░░░░░░░░░░░░░    5.5%    6 files
+Markdown    █░░░░░░░░░░░░░░░░░░░░░░░░    5.5%    6 files
+Shell       █░░░░░░░░░░░░░░░░░░░░░░░░    2.8%    3 files
+JSON        █░░░░░░░░░░░░░░░░░░░░░░░░    1.8%    2 files
+YAML        █░░░░░░░░░░░░░░░░░░░░░░░░    1.8%    2 files
+Other       █░░░░░░░░░░░░░░░░░░░░░░░░    1.8%    2 files
+```
+
+<sub>Based on my merged PRs and my own repos.</sub>
+
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nikitha-bit&theme=github_dark" width="49%" alt="Repositories per language" />
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Markdown](https://img.shields.io/badge/Markdown-4B5563?style=for-the-badge&logo=markdown&logoColor=white)
+![Shell](https://img.shields.io/badge/Shell-3A7D1E?style=for-the-badge&logo=gnubash&logoColor=white)
+![JSON](https://img.shields.io/badge/JSON-5E5C5C?style=for-the-badge&logo=json&logoColor=white)
+![YAML](https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white)
 
 </div>
 
